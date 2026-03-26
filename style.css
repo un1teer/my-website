@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+background: linear-gradient(to bottom, #ffffff, #919191);
+}
+/* Центрирование блока */
+.wrapper { 
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Основная панель */
+.panel {
+  background: #696969;
+  width: 900px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}/* Заголовок */
+.panel h1 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* Контейнер карточек */
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Карточка-кнопка */
+.card {
+  background: #565656;
+  width: 200px;
+  height: 160px;
+
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-size: 18px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Эффект при наведении */
+.card:hover {
+  background: #acacac;
+  transform: scale(1.05);
+}
+
+/* Карточка-список во всю ширину */
+.list {
+  width: auto;
+  height: auto;
+  text-align: left;
+  display: block;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Разрешаем прокрутку страницы */
+.wrapper {
+  min-height: 100vh;
+  height: auto;
+  padding: 20px 0;
+}
+
+/*стиль кнопки на главную*/
+.back{
+  display: inline-block;
+  margin-top: 10px;
+  
+  color: white;
+  text-decoration: none;
+  
+  opacity: 0.8;
+  transition:  0.3s;
+}
+
+.back:hover{
+  opacity: 1;
+  text-decoration: underline;
+}
